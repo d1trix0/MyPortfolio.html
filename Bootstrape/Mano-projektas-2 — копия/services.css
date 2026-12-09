@@ -1,0 +1,15 @@
+.services-content {
+    min-height: 1200px;
+}
+.column{
+    background-color: #336489;
+    border-radius: 8px;
+    padding: 20px;
+    color: #fff;
+}
+.pvz{
+    color: #8a2c2c;
+}
+.pvz p {
+    color: inherit;
+}
