@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Ilze Baltic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="about.css">
+      <link rel="icon"  type="image/png" href="image/f1.png">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Main navigation">
+            <div class="container">
+                <a class="site-logo" href="main.html" aria-label="F1 home"><img src="image/f1.png" alt="F1"><span class="site-title">Ilze Baltic</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto gap-4">
+                        <li class="nav-item"><a class="nav-link" href="main.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="option.html">Math Game</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="about.html" aria-current="page">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <button class="btn btn-outline-secondary gap-3" type="button" aria-label="Open options panel"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#optionsPanel"
+                            aria-controls="optionsPanel">
+                        ⚙️
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="optionsPanel" aria-labelledby="optionsPanelLabel">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-title h5" id="optionsPanelLabel">Listing options</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="mt-4">
+                <label for="theme-toggle" class="form-label">Theme</label>
+                <select id="theme-toggle" class="form-select">
+                    <option value="light">Light</option>
+                    <option value="dark">Dark</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    
+    <div id="main" class="container-fluid flex-grow-1 py-3 d-xl-flex flex-xl-column">
+        <div class="row g-3 flex-xl-grow-1">
+        <main class="content col-12 col-xl-10 p-3 p-md-4 rounded-3 bg-white">
+
+            <h2>What you can find</h2>
+            <div class="table-wrap table-responsive">
+                <table class="table table-striped table-hover align-middle mb-0">
+                    <caption class="caption-top">Examples of pre-loved items</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">House Name</th>
+                            <th scope="col">Description</th>
+                            <th scope="col">Area</th>
+                            <th scope="col">Rooms</th>
+                            <th scope="col"> price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Modern House</th>
+                            <td>A modern two-story house with panoramic windows and a cozy terrace.</td>
+                            <td>180 m²</td>
+                            <td>4</td>
+                            <td>€285,000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Cozy Home</th>
+                            <td>A cozy one-story house with a garden and a fireplace.</td>
+                            <td>120 m²</td>
+                            <td>3</td>
+                            <td>€195,000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Luxury Villa</th>
+                            <td>A luxurious villa with a private pool and stunning views.</td>
+                            <td>320 m²</td>
+                            <td>5</td>
+                            <td>€520,000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Scandinavian House</th>
+                            <td>A charming Scandinavian-style house with natural materials and a bright interior.</td>
+                            <td>125 m²</td>
+                            <td>4</td>
+                            <td>€340,000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Family Residence</th>
+                            <td>A spacious family home with a two-car garage, a separate kitchen, and a well-maintained yard.</td>
+                            <td>210 m²</td>
+                            <td>5</td>
+                            <td>€340,000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Minimalist House</th>
+                            <td>A minimalist house with a flat roof, clean architecture, and an open-plan interior. Perfect for modern living.</td>
+                            <td>145 m²</td>
+                            <td>4</td>
+                            <td>€245,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+        <aside class="asidebar col-12 col-xl-2 d-flex flex-column gap-3 p-3 rounded-3" aria-label="Featured items">
+            <img src="image/reklama-1.jpeg" alt="Featured item from Ilze Baltic">
+        </aside>
+        </div>
+    </div>
+    <footer class="footer py-2 text-center">
+        <p>&copy; 2026 Ilze Baltic. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="main.js"></script>
+</body>
+</html>
